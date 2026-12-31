@@ -94,7 +94,7 @@ export default function App() {
     formData.append("subject", "New Quote Request - Vesper Electrical");
 
     try {
-      const response = await fetch("https://app.web3forms.com/forms", {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         body: formData,
       });
