@@ -59,6 +59,13 @@ header {
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
+/* Find your top bar / header class in App.css */
+.header, nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px; /* Prevents the logo and phone button from touching */
+}
 
 .nav-inner {
   display: flex;
@@ -403,4 +410,14 @@ footer {
   padding: 1.75rem;
   text-align: left;
   transition: transform 0.25s ease, border-color 0.25s ease;
+}
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1rem; /* Adjust to match your logo's class name */
+  }
+  .call-btn {
+    padding: 8px 12px; /* Adjust to match your button's class name */
+    font-size: 0.85rem;
+    white-space: nowrap; /* Keeps the phone number on one line */
+  }
 }
