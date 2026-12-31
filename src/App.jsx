@@ -268,8 +268,7 @@ export default function App() {
 
             {submitted && (
               <div id="formStatus" style={{ display: "block" }}>
-                ✓ <strong>Demo Preview:</strong> In the live version, this
-                inquiry is sent straight to <strong>{BUSINESS.email}</strong>!
+                ✓ <strong>Success!</strong> Your inquiry has been sent to <strong>{BUSINESS.email}</strong>!
               </div>
             )}
                         {error && (
