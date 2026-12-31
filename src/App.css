@@ -421,3 +421,23 @@ footer {
     white-space: nowrap; /* Keeps the phone number on one line */
   }
 }
+@media (max-width: 600px) {
+  header, nav, .navbar, .header {
+    gap: 12px;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  /* Shrinks the logo text slightly so it doesn't collide with the button */
+  header a, nav a, .logo, .brand {
+    font-size: 0.9rem;
+    line-height: 1.2;
+  }
+
+  /* Makes the call button slightly more compact on mobile */
+  header button, nav button, .call-btn, header a:last-child, nav a:last-child {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+}
